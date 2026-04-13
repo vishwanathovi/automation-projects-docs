@@ -33,6 +33,8 @@ const config: Config = {
         docs: {
           routeBasePath: '/',
           sidebarPath: './sidebars.ts',
+          // Expand sidebar categories by default (default Docusaurus is collapsed).
+          sidebarCollapsed: false,
         },
         blog: false,
         theme: {

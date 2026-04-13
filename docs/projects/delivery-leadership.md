@@ -5,12 +5,19 @@ title: Leading delivery
 
 # Leading delivery
 
-**Team Lead / Delivery Manager** for multiple client programs spanning **Apple**, **ByteDance**, and **Meta**—owning roadmaps, stakeholder alignment, and shipped outcomes on **coding- and ML-heavy** workstreams.
+**Team Lead / Delivery Manager** on **coding- and ML-heavy** programs—**Apple**, **ByteDance**, and **MLEBench** tracks below.
 
-## Focus areas
+## Projects
 
-- **Delivery ownership** — milestones, dependencies, risk, and clear handoffs between engineering, annotation/ops, and client stakeholders.  
-- **Quality and predictability** — gates, reviews, and reporting so progress is visible before deadlines slip.  
-- **Cross-functional coordination** — aligning technical scope with business priorities across vendors and internal teams.  
+- **MLEBench** — Plan+Code  
+- **MLEBench** — OTS  
+- **Apple** — Coding MultiModality  
+- **ByteDance** — Marscode SFT  
+- **ByteDance** — Competitive coding SFT  
 
-This page summarizes delivery leadership experience; detailed engagement specifics stay under client confidentiality.
+## Responsibilities
+
+- **Team setup** — onboarding and structuring  
+- **Protocols & documentation** — standards, runbooks, and shared ways of working  
+- **Annotation & delivery** — driving throughput and quality goals on a regular cadence  
+

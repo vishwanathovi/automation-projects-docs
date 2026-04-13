@@ -21,7 +21,7 @@ Targeting **Team Lead (Delivery)** and **Automation Engineer** roles. Experience
 | [Marscode post-processing](./projects/marscode-delivery) | Python pipeline from raw chat/eval CSVs to cleaned data, LLM labels, QC, charts, and client-ready outputs |
 | [PG Agent (LangGraph)](./projects/pg-agent) | Agentic generation and validation of competitive-programming-style problem packs (statements, solutions, tests, sandbox runs) |
 | [VS Code Tab Capture](./projects/vscode-tab-capture) | TypeScript extension: accepted Copilot-style completions → structured JSONL, sessions, filters, and metrics |
-| [Leading delivery](./projects/delivery-leadership) | Team Lead / Delivery Manager across client programs (**Apple**, **ByteDance**, **Meta**) on coding- and ML-heavy delivery |
+| [Leading delivery](./projects/delivery-leadership) | Team Lead / Delivery Manager — **MLEBench** (Plan+Code, OTS), **Apple** (Coding MultiModality), **ByteDance** (Marscode SFT, competitive coding SFT) |
 
 ## Source repositories
 

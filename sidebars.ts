@@ -10,6 +10,7 @@ const sidebars: SidebarsConfig = {
         'projects/marscode-delivery',
         'projects/pg-agent',
         'projects/vscode-tab-capture',
+        'projects/delivery-leadership',
       ],
     },
   ],
